@@ -27,3 +27,6 @@ Este projeto segue rigorosos padrões de gestão de comunicação:
 
 Desenvolvido por **Vinicius de Araujo Chavari** como parte da disciplina de Ferramentas e Qualidade em Projeto de Software - Anhanguera Educacional.
 # agrotech-monitoring-system
+
+
+--- Status: Estrutura de dados em planeamento.
